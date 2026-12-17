@@ -29,11 +29,13 @@
 
 **Lenguajes**
 
-<img src="https://skillicons.dev/icons?i=php,js,dart,html,css,sql,powershell" alt="Lenguajes: PHP, JavaScript, Dart, HTML, CSS, SQL, PowerShell" />
+<img src="https://skillicons.dev/icons?i=php,js,ts,dart,rust,html,css,powershell" alt="Lenguajes: PHP, JavaScript, TypeScript, Dart, Rust, HTML, CSS, PowerShell" />
 
-**Frameworks y herramientas**
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=laravel,flutter,postgres,mysql,git,github,vscode" alt="Herramientas: Laravel, Flutter, PostgreSQL, MySQL, Git, GitHub, VS Code" />
+**Frameworks, bases de datos y herramientas**
+
+<img src="https://skillicons.dev/icons?i=laravel,react,flutter,postgres,mysql,git,github,vscode" alt="Herramientas: Laravel, React, Flutter, PostgreSQL, MySQL, Git, GitHub, VS Code" />
 
 </div>
 
@@ -58,10 +60,11 @@
 
 | Proyecto | Descripción | Tecnologías |
 | :-- | :-- | :-- |
-| 💧 **app_9ids2** | App móvil con login, menú lateral, usuarios y recordatorio de agua con notificaciones | `Flutter` `Dart` |
-| 🎵 **Modelo dimensional Chinook** | Modelo dimensional de una tienda de música con tablas de hechos, dimensiones y gráficas | `PostgreSQL` `SQL` |
-| ⌨️ **Laboratorio de teclado** | Web local para probar teclas, atajos y explorar dispositivos HID | `HTML` `CSS` `JavaScript` |
-| 📼 **VHS Cover Manager** | Script que inserta portadas PNG en videos MP4 digitalizados de VHS | `PowerShell` `FFmpeg` |
+| 🖥️ [**hardware-lab-mx**](https://github.com/TU_USUARIO/hardware-lab-mx) | Suite web local de diagnóstico visual para periféricos (teclado, mouse, audio, pantalla, WebHID) con inventario de atajos e historial de compras en MXN | `JavaScript` `WebHID` |
+| 📘 [**guia-github**](https://github.com/TU_USUARIO/guia-github) | Guía interactiva de Git y GitHub en español, con comandos esenciales, flujos paso a paso y soluciones a errores comunes | `HTML` `CSS` `JavaScript` |
+| ⛓️ [**registro_ventas_solana**](https://github.com/TU_USUARIO/registro_ventas_solana) | Registro de ventas y clientes con límites configurables por negocio y firma con wallet en Devnet | `Rust` `Anchor` `React` `TypeScript` |
+| 📱 [**comparador-celulares**](https://github.com/TU_USUARIO/comparador-celulares) | Comparador de celulares en la web | `JavaScript` |
+| 📼 [**vhs-cover-manager**](https://github.com/TU_USUARIO/vhs-cover-manager) | Script que inserta portadas PNG en videos MP4 digitalizados de VHS | `PowerShell` `FFmpeg` |
 
 ---
 
