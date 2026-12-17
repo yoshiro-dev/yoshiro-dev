@@ -19,7 +19,8 @@
 - 🔭 Actualmente trabajando con **Laravel**, **Flutter** y **bases de datos SQL**
 - 🤖 Explorando **machine learning con TensorFlow** y **análisis de datos con Power BI**
 - 🌱 Aprendiendo seguridad de la información y mejorando mi inglés
-- 🧼 Me importa el código limpio, la accesibilidad y la buena usabilidad
+- 🧼 Me importa el código limpio, la accesibilidad, la buena usabilidad y, sobre todo, la seguridad
+- 🛡️ Con conocimientos básicos en redes y ciberseguridad
 - ⚡ Dato curioso: me gusta automatizar todo lo que se pueda con scripts
 
 ---
@@ -40,13 +41,15 @@
 
 <br/><br/>
 
-**Datos, BI e infraestructura**
+**Datos, BI, redes e infraestructura**
 
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
 <img src="https://img.shields.io/badge/Machine_Learning-0A7BBB?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Machine Learning" />
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 <img src="https://img.shields.io/badge/Pentaho_Spoon-0D6EFD?style=for-the-badge" alt="Pentaho Spoon (PDI)" />
 <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox" />
+<img src="https://img.shields.io/badge/Redes-b%C3%A1sico-2E7D32?style=for-the-badge" alt="Redes, nivel básico" />
+<img src="https://img.shields.io/badge/Ciberseguridad-b%C3%A1sico-B71C1C?style=for-the-badge" alt="Ciberseguridad, nivel básico" />
 
 </div>
 
@@ -56,11 +59,11 @@
 
 | Proyecto | Descripción | Tecnologías |
 | :-- | :-- | :-- |
-| 🖥️ [**hardware-lab-mx**](https://github.com/yoshiro-dev/hardware-lab-mx) | Suite web local de diagnóstico visual para periféricos (teclado, mouse, audio, pantalla, WebHID) con inventario de atajos e historial de compras en MXN | `JavaScript` `WebHID` |
-| 📘 [**guia-github**](https://github.com/yoshiro-dev/guia-github) | Guía interactiva de Git y GitHub en español, con comandos esenciales, flujos paso a paso y soluciones a errores comunes | `HTML` `CSS` `JavaScript` |
-| ⛓️ [**registro_ventas_solana**](https://github.com/yoshiro-dev/registro_ventas_solana) | Registro de ventas y clientes con límites configurables por negocio y firma con wallet en Devnet | `Rust` `Anchor` `React` `TypeScript` |
-| 📱 [**comparador-celulares**](https://github.com/yoshiro-dev/comparador-celulares) | Comparador de celulares en la web | `JavaScript` |
-| 📼 [**vhs-cover-manager**](https://github.com/yoshiro-dev/vhs-cover-manager) | Script que inserta portadas PNG en videos MP4 digitalizados de VHS | `PowerShell` `FFmpeg` |
+| 🖥️ [**hardware-lab-mx**](https://github.com/yoshiro-dev/hardware-lab-mx) | Suite web local de diagnóstico visual para periféricos (teclado, mouse, audio, pantalla, WebHID) con inventario de atajos e historial de compras en MXN | <img src="https://skillicons.dev/icons?i=js" height="36" alt="JavaScript" /> <img src="https://img.shields.io/badge/WebHID-API-555555?style=flat-square" alt="WebHID" /> |
+| 📘 [**guia-github**](https://github.com/yoshiro-dev/guia-github) | Guía interactiva de Git y GitHub en español, con comandos esenciales, flujos paso a paso y soluciones a errores comunes | <img src="https://skillicons.dev/icons?i=html,css,js" height="36" alt="HTML, CSS y JavaScript" /> |
+| ⛓️ [**registro_ventas_solana**](https://github.com/yoshiro-dev/registro_ventas_solana) | Registro de ventas y clientes con límites configurables por negocio y firma con wallet en Devnet | <img src="https://skillicons.dev/icons?i=rust,react,ts" height="36" alt="Rust, React y TypeScript" /> <img src="https://img.shields.io/badge/Anchor-Solana-512BD4?style=flat-square&logo=solana&logoColor=white" alt="Anchor sobre Solana" /> |
+| 📱 [**comparador-celulares**](https://github.com/yoshiro-dev/comparador-celulares) | Comparador de celulares en la web | <img src="https://skillicons.dev/icons?i=js" height="36" alt="JavaScript" /> |
+| 📼 [**vhs-cover-manager**](https://github.com/yoshiro-dev/vhs-cover-manager) | Script que inserta portadas PNG en videos MP4 digitalizados de VHS | <img src="https://skillicons.dev/icons?i=powershell" height="36" alt="PowerShell" /> <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" /> |
 
 ---
 
