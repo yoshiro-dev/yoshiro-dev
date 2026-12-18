@@ -86,6 +86,7 @@
 
 <div align="center">
 
+<a href="https://yoshiro-dev.github.io"><img src="https://img.shields.io/badge/Portafolio-yoshiro--dev.github.io-00C9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio web" /></a>
 <a href="https://github.com/yoshiro-dev"><img src="https://img.shields.io/badge/GitHub-yoshiro--dev-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil de GitHub" /></a>
 
 </div>
